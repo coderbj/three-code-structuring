@@ -1,0 +1,17 @@
+{
+  "name": "13-3d-text",
+  "version": "1.0.0",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "vite --host"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "lil-gui": "0.21",
+    "three": "0.164.1",
+    "vite": "^8.0.2",
+    "normalize.css": "^8.0.1"
+  }
+}
